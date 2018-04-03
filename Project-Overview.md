@@ -7,3 +7,8 @@ I'm not the first person to create a Raspberry Pi Garage Door Opener. However, I
 https://www.raspberrypi.org/products/raspberry-pi-zero-w/
 This version of the Raspberry Pi comes with scaled down USB and HDMI ports and no Ethernet. Its cheaper than the B, and it also doesn't come with pre-soldered header pins, which will let us more easily solder our own wires to make the final product a little more robust. This device will serve as the bridge between the world of digital network communications via TCP and the world of General Purpose Input/Output (GPIO) electronics. 
 ![](https://www.electrokit.com/public/upload/productimage/54741-24877-4.jpg)
+
+## 5V relay
+https://www.amazon.com/gp/product/B00E0NTPP4/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1
+This device lets us take a 3.3V GPIO signal from the Raspberry Pi, and use it to flip on or off the 5V signal needed to control the garage door. Think of it as the electronic equivalent of a light switch. This one has more channels than I actually need, but I wasn't able to find any single channel 5V relays. 
+![](https://images-na.ssl-images-amazon.com/images/I/61bL8%2BRf9IL._SL1000_.jpg)
