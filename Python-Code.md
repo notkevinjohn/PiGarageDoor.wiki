@@ -8,5 +8,9 @@ After this, we specify that we will be controlling the device attached to pin 17
 ![](https://github.com/notkevinjohn/PiGarageDoor/blob/master/Docs/Images/pin17.png?raw=true)
 
 
+The next line specifies we will be using the Broadcom chip for our GPIO controller. The line after that tells the Raspberry Pi not to give us warnings about our  GPIO code. Finally, we specify that pin 17 is going to be used as an output pin that we can drive high or low, and not an input pin which we can measure if its being driven high or low. 
+
+The last part of the code is the most important. Here we turn the pin on, wait 1 second, and turn it off. This is equivalent to holding down the physical button that controls your current garage door for 1 second, and then letting it up. 
+
 
 
