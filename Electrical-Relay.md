@@ -1,1 +1,3 @@
 ![](https://github.com/notkevinjohn/PiGarageDoor/blob/master/Docs/Images/relay.jpg?raw=true)
+
+This device allows us to open or close the circuit on the right hand side of the board by sending a signal to the left hand side of the board. The circuit on the left hand side of the board runs at 3.3V. The circuit on the right hand side of the board can be up to 30V. Most garage doors are likely going to be 5-18V. 
