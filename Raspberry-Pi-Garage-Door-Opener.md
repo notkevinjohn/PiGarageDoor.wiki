@@ -4,6 +4,8 @@ There are several options out there for a smart garage door opener. You can buy 
 
 In this tutorial, I take a slightly different approach to a problem that is, admittedly, already saturated with solutions. My intention was a solution that was as simple as it could possibly be; but also offered a meaningful glimpse into several important concepts in the areas of the Internet of Things. Here's a general overview of the technologies employed in this walk-through.
 
+The end result of this project is something simple: A garage door that can be controlled by a simple button on an Android phone. 
+
 Basic Electronics - The circuit that most garage door openers use to control the lifting motor is about as simple a circuit as you could imagine: when the switch is open the motor does nothing, when the switch is briefly closed the motor engages. We'll see how to extend this circuit to add a second switch, without losing the first one. 
 
 Electrical Relay - This is a very useful device in the IoT/Automation space. Its a component that works just a light switch, turning other devices on or off, but is controlled by an electrical signal. We'll learn how to wire this to the garage door and the to the Pi. 
