@@ -1,0 +1,1 @@
+To make things even easier, we can use Tasker to automatically open the SSH Button app (and prompt us to open the door) as soon as our phone detects our local wireless network. Aside from being convenient, this also prevents us from trying to open the door before we are actually on the network.
