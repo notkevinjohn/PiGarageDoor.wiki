@@ -1,10 +1,10 @@
 There are several options out there for a smart garage door opener. You can buy a complete solution that involves replacing the lifter with one that has some embedded electronics. There are off-the-shelf after markets parts that connect to existing lifters to make them remotely operable over a smart home network, or even over the internet. There are even other Raspberry Pi solutions that involve running a little web-server on the Pi that exposes the functions of the garage door opener. 
 
+The end result of this project is something simple: A garage door that can be controlled by a simple button on an Android phone. 
+
 ![](https://github.com/notkevinjohn/PiGarageDoor/blob/master/Docs/Images/Completed.jpg?raw=true)
 
 In this tutorial, I take a slightly different approach to a problem that is, admittedly, already saturated with solutions. My intention was a solution that was as simple as it could possibly be; but also offered a meaningful glimpse into several important concepts in the areas of the Internet of Things. Here's a general overview of the technologies employed in this walk-through.
-
-The end result of this project is something simple: A garage door that can be controlled by a simple button on an Android phone. 
 
 Basic Electronics - The circuit that most garage door openers use to control the lifting motor is about as simple a circuit as you could imagine: when the switch is open the motor does nothing, when the switch is briefly closed the motor engages. We'll see how to extend this circuit to add a second switch, without losing the first one. 
 
