@@ -16,11 +16,14 @@ We'll gain hands on experience working with the Raspberry Pi, one of the preemin
 ### Setting up the Raspberry Pi and getting it running.
 ### Using the Raspberry Pi as a General Purpose Input/Output device (GPIO).
 ### Connecting the Raspberry Pi to a wireless network.
-### Communicating with Raspberry Pi using SSH.  
+### Communicating with Raspberry Pi using SSH. 
+ 
 
 ## Android Integration
 Here we install a free program called SSH Button that lets us bind a single button in our Android App to a remote SSH script running on the Raspberry Pi. 
 
+##Going Further
+We'll look at how to connect our garage door opener to the internet so we can open it from anywhere, and how to implement security that's good enough that doing this doesn't pose a risk.
 
 
 
