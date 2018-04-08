@@ -10,7 +10,7 @@ This device uses screw terminators for connecting wires to the pins. Unscrew the
 
 VCC - Power. We will connect this to the 3.3V output pin of the Raspberry Pi
 
-IN - Input. We will connect this to one of the GPIO pins from the Raspberry Pi 
+IN - Input. We will connect this to one of the GPIO pins from the Raspberry Pi. If this pin is high (3.3V) the relay is set to on. If its low (0V) the relay is set to off. 
 
 GND - Ground. We will connect this to the Ground pin from Raspberry Pi
 
