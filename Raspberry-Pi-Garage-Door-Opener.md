@@ -13,10 +13,13 @@ This is a very useful device in the IoT/Automation space. Its a component that w
 
 ## Raspberry Pi 
 We'll gain hands on experience working with the Raspberry Pi, one of the preeminent micro-linux computers on the market today. It's small, it's powerful, it's cheap, it's a great machine. This will include:
-## Setting up the Raspberry Pi and getting it running.
+### Setting up the Raspberry Pi and getting it running.
 ### Using the Raspberry Pi as a General Purpose Input/Output device (GPIO).
 ### Connecting the Raspberry Pi to a wireless network.
 ### Communicating with Raspberry Pi using SSH.  
+
+## Android Integration
+Here we install a free program called SSH Button that lets us bind a single button in our Android App to a remote SSH script running on the Raspberry Pi. 
 
 
 
